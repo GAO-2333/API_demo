@@ -1,0 +1,9 @@
+# 忽略配置文件（里面包含API Key）
+application.properties
+
+# 忽略IDE文件
+.idea/
+*.iml
+
+# 忽略编译文件
+target/

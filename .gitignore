@@ -1,0 +1,32 @@
+# Compiled files
+*.class
+target/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.project
+.classpath
+.vscode/
+
+# Log files
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Application properties (contains API keys and passwords)
+application.properties
+
+# Test files
+test.http
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
